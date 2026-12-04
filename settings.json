@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "DarkZyroxBot1.0",
+    "username": "purtatnik_dabstep27",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "DarkZyroxBot1.0",
-    "port": 27778,
+    "ip": "PuberLand.aternos.me",
+    "port": 31244,
     "version": "1.20.1",
     "try-creative": false
   },
